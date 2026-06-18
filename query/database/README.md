@@ -5,7 +5,6 @@
 
 - [SQL](#sql)
   - [Sample 1](#sample-1)
-  - [Sample 2](#sample-1)
 
 ---
 
