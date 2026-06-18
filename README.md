@@ -18,7 +18,7 @@ This repository is going to describe my practices, learned subjects and projects
 
 Here is all about queries in database. There are some samples in this directory. Recommend you to take a look.
 
-[Click on me to take a  trip to `Queries` repository](#https://github.com/NimaAthari99/DataBase/tree/main/query/database)
+[Click on me to take a  trip to `Queries` repository](https://github.com/NimaAthari99/DataBase/tree/main/query/database)
 
 ***[🔝 Table Of Contents](#table-of-contents)***
 
