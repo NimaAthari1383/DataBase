@@ -4,7 +4,7 @@
 
 - [Query](#query)
   - [Database](#database)
-  - [Table](#tyable)
+  - [Table](#table)
 
 ---
 

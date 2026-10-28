@@ -12,11 +12,13 @@
 
 ### Sample 1
 
+```bash
 CREATE TABLE TBLNAME (
     attribute1 int PRIMARY,
     attribute2 varchar(30) NOT NULL,
     attribute3 char(10) NULL,
     );
+```
 
 ***[🔝 Table Of Contents](#table-of-contents)***
 
